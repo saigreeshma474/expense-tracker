@@ -118,7 +118,7 @@ Open `http://localhost:5173` in your browser.
 ![MongoDB Atlas](client/screenshots/atlas-db.png)
 
 ### Code0 AI IDE in VS Code
-![Code0 Usage](client/screenshots/codezero.png)
+![Code0 Usage](client/screenshots/CodeZero.png)
 
 ## 8. AI Development Experience (Code0)
 
